@@ -1,0 +1,94 @@
+/* Reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background:#f7f7f7; color:#222; line-height:1.6; }
+
+/* Header */
+header {
+  background: #fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.logo { font-weight:700; font-size:20px; }
+nav a { margin-left:20px; text-decoration:none; color:#333; font-weight:500; }
+nav a.active, nav a:hover { color:#007bff; }
+
+/* Hero */
+.hero {
+  height: calc(100vh - 72px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+  background: linear-gradient(90deg, #0b74d1 0%, #00c1d4 100%);
+  color: #fff;
+}
+.hero-inner {
+  display:flex;
+  align-items:center;
+  gap:30px;
+  max-width:1100px;
+  width:100%;
+}
+
+/* Profile image */
+.profile {
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.2);
+  border:6px solid rgba(255,255,255,0.12);
+}
+
+/* Hero text */
+.hero-text h1 { font-size:34px; margin-bottom:10px; }
+.hero-text h1 span { font-weight:700; }
+.hero-text p { margin-bottom:16px; font-size:16px; opacity:0.95; }
+.btn {
+  display:inline-block;
+  padding:10px 20px;
+  background:#fff;
+  color:#007bff;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:700;
+}
+
+/* Sections */
+.about, .projects, .contact {
+  padding:60px 40px;
+  max-width:1000px;
+  margin:0 auto;
+  background:transparent;
+}
+.about h2, .projects h2, .contact h2 { font-size:28px; margin-bottom:16px; }
+
+/* Projects grid */
+.project-grid {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:18px;
+  margin-top:18px;
+}
+.project-card {
+  background:#fff;
+  padding:18px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Responsive */
+@media (max-width:900px) {
+  .hero-inner { flex-direction:column; text-align:center; }
+  .profile { width:180px; height:180px; }
+  .project-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width:600px) {
+  header { padding:12px 18px; }
+  nav a { margin-left:12px; font-size:14px; }
+  .project-grid { grid-template-columns: 1fr; }
+  .hero { padding:20px; height:auto; }
+}
